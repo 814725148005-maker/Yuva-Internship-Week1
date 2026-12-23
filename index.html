@@ -4,174 +4,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f2f5fa;
-            color: #222;
-        }
+   <title>Aravinth SU | Personal Portfolio</title>
 
-        header {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 30px;
-        }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        nav {
-            background: #1e40af;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        section {
-            padding: 25px;
-            margin: 20px;
-            background: white;
-            border-radius: 10px;
-        }
-
-        .profile {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .projects {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .card {
-            background: #e0e7ff;
-            padding: 20px;
-            border-radius: 10px;
-            flex: 1;
-            min-width: 180px;
-        }
-
-        input, textarea {
-            width: 95%;
-            padding: 10px;
-            margin: 8px 0;
-        }
-
-        button {
-            background: #1e40af;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            cursor: pointer;
-        }
-
-        footer {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>My Portfolio</h1>
-        <p>Welcome to My Personal Website</p>
-        <img src="profile.jpg"
-             alt="My profile photograph"
-             class="profile">
-    </header>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Aravinth SU<span>.</span></h2>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            Hello! I am a college student interested in
-            technology and web development. I enjoy learning
-            programming and creating new projects.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Java</li>
-            <li>Python</li>
-            <li>Problem Solving</li>
-        </ul>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="projects">
-            <div class="card">
-                <h3>Project 1</h3>
-                <p>Personal Portfolio Website using HTML.</p>
-            </div>
-
-            <div class="card">
-                <h3>Project 2</h3>
-                <p>Student Management System.</p>
-            </div>
-
-            <div class="card">
-                <h3>Project 3</h3>
-                <p>Simple Calculator Application.</p>
-            </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </div>
-    </section>
+    </nav>
+</header>
 
-    <!-- Contact Form -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+<main>
 
-        <form>
-            <label>Name:</label>
-            <input type="text" placeholder="Enter your name"
-                   required>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h4>HELLO, WELCOME TO MY PORTFOLIO</h4>
 
-            <label>Email:</label>
-            <input type="email" placeholder="Enter your email"
-                   required>
+        <h1>Hi, I'm <span>Aravinth SU</span></h1>
+<h2>Aspiring Software Developer</h2>
 
-            <label>Message:</label>
-            <textarea placeholder="Enter your message"
-                      required></textarea>
+       <p class="about-text">
+    I am Aravinth SU, a motivated student interested in
+    programming, web development and emerging technologies.
+    I enjoy learning new things, solving problems and creating
+    useful projects. My goal is to become a skilled developer
+    and build innovative applications.
+</p>
 
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Portfolio. All Rights Reserved.</p>
-    </footer>
+<section id="about" class="section">
+    <h2>About <span>Me</span></h2>
+
+    <p class="about-text">
+        I am a motivated student interested in programming,
+        web development and emerging technologies. I enjoy
+        learning new things, solving problems and creating
+        useful projects. My goal is to become a skilled
+        developer and build innovative applications.
+    </p>
+</section>
+
+<section id="skills" class="section skills-section">
+    <h2>My <span>Skills</span></h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web Page Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web Page Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Problem Solving</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                A personal website designed using HTML
+                and CSS to showcase my profile and skills.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Dashboard</h3>
+            <p>
+                A dashboard concept for managing student
+                information and academic activities.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Python Application</h3>
+            <p>
+                A beginner-friendly application developed
+                to practise programming concepts.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <h2>Contact <span>Me</span></h2>
+
+    <p>Let's connect and create something amazing!</p>
+
+        <a href="mailto:aravinthsu126@gmail.com" class="btn">
+
+        Send Email
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Aravinth SU | My Portfolio</p>
+</footer>
 
 </body>
 </html>
