@@ -1,141 +1,71 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-   <title>Aravinth SU | Personal Portfolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aravinth SU | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
+  <header class="site-header" id="top">
     <nav class="navbar">
-        <h2 class="logo">Aravinth SU<span>.</span></h2>
-
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+      <a class="logo" href="#home">Aravinth<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Switch colour theme">🌙 Dark mode</button>
     </nav>
-</header>
+  </header>
 
-<main>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Aravinth SU</span></h1>
+        <h2>Student | Aspiring Developer</h2>
+        <p>I enjoy learning technology, building creative projects and exploring new ideas.</p>
+        <a class="primary-btn" href="#projects">Explore my work</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit">A<span>SU</span></div></div>
+    </section>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <h4>HELLO, WELCOME TO MY PORTFOLIO</h4>
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div>
+      <div class="about-card"><p>I am Aravinth SU, a student interested in programming and web development. I like learning new skills, creating things independently and working on useful projects. My goal is to improve my technical knowledge and become a confident developer.</p></div>
+    </section>
 
-        <h1>Hi, I'm <span>Aravinth SU</span></h1>
-<h2>Aspiring Software Developer</h2>
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I LEARN</p><h2>My Skills</h2></div>
+      <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Python</span><span>Problem Solving</span></div>
+    </section>
 
-       <p class="about-text">
-    I am Aravinth SU, a motivated student interested in
-    programming, web development and emerging technologies.
-    I enjoy learning new things, solving problems and creating
-    useful projects. My goal is to become a skilled developer
-    and build innovative applications.
-</p>
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">WHAT I'VE BUILT</p><h2>My Projects</h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-icon">✦</div><h3>Personal Portfolio</h3><p>A responsive website to introduce myself and display my skills.</p></article>
+        <article class="project-card"><div class="project-icon">⌘</div><h3>Student Management System</h3><p>A concept project for organising student information.</p></article>
+        <article class="project-card"><div class="project-icon">▦</div><h3>Simple Calculator</h3><p>A beginner-friendly project for performing basic calculations.</p></article>
+      </div>
+    </section>
 
-        <a href="#projects" class="btn">Explore My Work</a>
-    </div>
-</section>
+    <section class="section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2></div>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="Enter your email">
+        <p id="emailError" class="error-message" role="alert" aria-live="polite"></p>
+        <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+        <button class="primary-btn" type="submit">Send message</button>
+        <p id="formSuccess" class="success-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
 
-<section id="about" class="section">
-    <h2>About <span>Me</span></h2>
-
-    <p class="about-text">
-        I am a motivated student interested in programming,
-        web development and emerging technologies. I enjoy
-        learning new things, solving problems and creating
-        useful projects. My goal is to become a skilled
-        developer and build innovative applications.
-    </p>
-</section>
-
-<section id="skills" class="section skills-section">
-    <h2>My <span>Skills</span></h2>
-
-    <div class="skills-container">
-        <div class="skill-card">
-            <h3>HTML</h3>
-            <p>Web Page Structure</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>CSS</h3>
-            <p>Web Page Styling</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Java</h3>
-            <p>Programming</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Python</h3>
-            <p>Problem Solving</p>
-        </div>
-    </div>
-</section>
-
-<section id="projects" class="section">
-    <h2>My <span>Projects</span></h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <h3>Personal Portfolio</h3>
-            <p>
-                A personal website designed using HTML
-                and CSS to showcase my profile and skills.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Student Dashboard</h3>
-            <p>
-                A dashboard concept for managing student
-                information and academic activities.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Python Application</h3>
-            <p>
-                A beginner-friendly application developed
-                to practise programming concepts.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<section id="contact" class="contact-section">
-    <h2>Contact <span>Me</span></h2>
-
-    <p>Let's connect and create something amazing!</p>
-
-        <a href="mailto:aravinthsu126@gmail.com" class="btn">
-
-        Send Email
-    </a>
-</section>
-
-</main>
-
-<footer>
-    <p>© 2026 Aravinth SU | My Portfolio</p>
-</footer>
-
+  <footer><p>© 2026 Aravinth SU. Built with HTML, CSS and JavaScript.</p></footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
 </body>
 </html>
